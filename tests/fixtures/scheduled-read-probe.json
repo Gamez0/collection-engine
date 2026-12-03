@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "environment": "mock",
+  "is_mock": true,
+  "probe_id": "probe-6c29e8b4f13a",
+  "status": "success",
+  "observations": [
+    {
+      "series_id": "TEST_ALPHA",
+      "value": 7.3819,
+      "unit": "synthetic",
+      "observation_date": "2026-12-03"
+    },
+    {
+      "series_id": "TEST_BETA",
+      "value": 2.1463,
+      "unit": "synthetic",
+      "observation_date": "2026-12-03"
+    }
+  ],
+  "warning": "Synthetic test fixture only. Never use for investment."
+}
