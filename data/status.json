@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "retrieved_at": "2026-12-03T04:53:35.798263+00:00",
+  "observation_date": "2026-12-01",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "success"
+    }
+  ],
+  "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+}
