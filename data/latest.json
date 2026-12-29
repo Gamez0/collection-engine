@@ -1,13 +1,13 @@
 {
   "series_id": "DGS10",
-  "value": 5.02,
+  "value": 5.04,
   "unit": "percent_per_annum",
-  "observation_date": "2026-12-22",
-  "observation_age_days": 5,
+  "observation_date": "2026-12-24",
+  "observation_age_days": 4,
   "frequency": "daily",
   "source": "FRED / Federal Reserve Board",
   "source_url": "https://fred.stlouisfed.org/series/DGS10",
   "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-  "retrieved_at": "2026-12-28T02:22:39.815102+00:00",
+  "retrieved_at": "2026-12-29T04:24:26.863648+00:00",
   "schema_version": 1
 }
